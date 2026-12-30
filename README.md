@@ -1,5 +1,7 @@
 # World Buff Shot
 
+<img src="assets/logo.png" alt="World Buff Shot logo: a skull inside a golden camera lens" width="160">
+
 World of Warcraft addon that takes a screenshot when you kill an enemy player who has
 world buffs, and shows which ones they lost. Kills without a known world buff are ignored.
 

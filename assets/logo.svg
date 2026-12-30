@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="background" cx="50%" cy="50%" r="72%">
+      <stop offset="0" stop-color="#5b2a86"/>
+      <stop offset="0.6" stop-color="#2a1245"/>
+      <stop offset="1" stop-color="#10081c"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop offset="0.6" stop-color="#ffb52e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffb52e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset="0.5" stop-color="#f2a71b"/>
+      <stop offset="1" stop-color="#a85f08"/>
+    </linearGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d9cdb8"/>
+    </linearGradient>
+    <path id="b" d="M360 256 L401.3 184.4 A162 162 0 0 1 390.6 346.1 L308 346.1 Z"/>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#background)"/>
+  <circle cx="256" cy="256" r="236" fill="url(#glow)"/>
+
+  <!-- Lens -->
+  <circle cx="256" cy="256" r="178" fill="#160a26"/>
+  <g fill="url(#blade)" stroke="#160a26" stroke-width="6" stroke-linejoin="round">
+    <use href="#b"/>
+    <use href="#b" transform="rotate(60 256 256)"/>
+    <use href="#b" transform="rotate(120 256 256)"/>
+    <use href="#b" transform="rotate(180 256 256)"/>
+    <use href="#b" transform="rotate(240 256 256)"/>
+    <use href="#b" transform="rotate(300 256 256)"/>
+  </g>
+  <circle cx="256" cy="256" r="174" fill="none" stroke="#ffd566" stroke-width="10"/>
+
+  <!-- Skull -->
+  <path fill="url(#bone)" d="M256 184 C210 184 193 214 193 247 C193 269 203 280 215 288 L215 306 Q215 316 225 316 L287 316 Q297 316 297 306 L297 288 C309 280 319 269 319 247 C319 214 302 184 256 184 Z"/>
+  <g fill="#160a26">
+    <ellipse cx="231" cy="250" rx="17" ry="19"/>
+    <ellipse cx="281" cy="250" rx="17" ry="19"/>
+    <path d="M256 268 L247 286 L265 286 Z"/>
+    <path d="M237 299 h5 v17 h-5 z M253.500 299 h5 v17 h-5 z M270 299 h5 v17 h-5 z"/>
+  </g>
+  <circle cx="231" cy="252" r="6" fill="#ff4b3a"/>
+  <circle cx="281" cy="252" r="6" fill="#ff4b3a"/>
+
+  <!-- Viewfinder -->
+  <g fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 116 V40 H116"/>
+    <path d="M396 40 H472 V116"/>
+    <path d="M472 396 V472 H396"/>
+    <path d="M116 472 H40 V396"/>
+  </g>
+</svg>
